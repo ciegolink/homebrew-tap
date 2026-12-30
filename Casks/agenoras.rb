@@ -1,6 +1,6 @@
 cask "agenoras" do
-  version "0.1.12"
-  sha256 "2ec31ad7538383db1c18ec691ce7e417d58b158d31aa51906c72292cfb1c8eda"
+  version "0.1.13"
+  sha256 "0c7919cb189584e03a0a185e6daa82cf7614cfb155b4cfcf744542e3be92a074"
 
   url "https://github.com/ciegolink/agenoras/releases/download/v#{version}/Agenoras.dmg"
   name "Agenoras"
